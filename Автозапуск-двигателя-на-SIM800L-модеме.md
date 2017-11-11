@@ -6,18 +6,25 @@
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/Arduino%2BSim800l.JPG)
 
 ## Как подключается устройство
-[75.3777](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/autostart.jpg)
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/autostart.jpg)
 
 ## Как это работает прошивка
 Ардуино слушает виртуальный серийный порт получая и отправляя АТ команды от модема и вмодем.
 Каждых 10 секунд читает температуру с датчиков DS18B20 обновляя переменные `TempDS0, TempDS1, TempDS2` 
-Каждые 5 минут открывает GPRS соедениение и отправляет пакет вида 
+Каждые 5 минут открывает GPRS соедениение и отправляет пакет вида
+ 
 `#80-00-00-XX-XX-XX#SensorName`
+
 `#Temp1#12.05`
+
 `#Temp2#24.01`
+
 `#Temp2#15.03`
+
 `#Vbat#13.01`
+
 `#Uptime#7996`
+
 `##`
 
 ## Какие функции поддерживает
