@@ -21,6 +21,46 @@
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/lower_soldering.JPG)
 
+расположение элементов на верхнем слое
+
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/upper_soldering.JPG)
+
+2. DC-DC преобразователь настроенный на 4 вольта, заменен переменный резистор на постоянный сопротивлением в 27 Ком
+
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/DC-DC-Mini-27K.jpg)
+
+3. Шунтирующие диоды 1N4007 - 6 штук
+
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/1N4007.jpg)
+
+4. Транзисторы BD139 - 6 штук 
+
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/BD139.jpg)
+
+5. Клеммники с шагом 5,08 мм - 10 штук
+
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/5.08.jpg)
+
+6. Реле HJR1-2C L12V для антенны иммобилайзера
+
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/HJR1-2CL12V.jpg)
+
+7. Arduino Pro Mini  8Mhz 3.3V  с панелькой
+
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/ArduinoProMini.jpg)
+
+8. GSM модем Sim800L на красной платке
+
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/Sim800L_red.jpg)
+
+9. Цифровой датчик температуры DS18B20, от 1 до 3, возможно увеличить число прошивкой до 20
+Правильное подключение 
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/%2B3DS18B20.JPG)
+
+Правильная пайка транзисторов и диодов
+
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/%2BBD139%2B1N4007.JPG)
+
 
 
 
