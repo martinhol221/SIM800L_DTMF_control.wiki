@@ -56,7 +56,7 @@
 9. Цифровой датчик температуры DS18B20, от 1 до 3, возможно увеличить число прошивкой до 20
 Правильное подключение 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/%2B3DS18B20.JPG)
-![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/Ds18B20.JPG)
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/Ds18B20.jpg)
 
 Правильная пайка транзисторов и диодов
 
