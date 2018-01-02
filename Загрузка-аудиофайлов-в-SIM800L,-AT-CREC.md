@@ -6,6 +6,7 @@
 2. Подготовить 10 аудиофайлов в формате **.ARM** и именами `1.arm .... 10.arm`, или загрузить [уже готовый архив с файлами](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/Voise_for_%20Series_ArmFile_Download_v1.00.rar) 
 
 3. Соединить землю модема и UART- USB конвертера и TX на RX, RX на TX , подав на модем питание.
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/load_audio.JPG)
 
 4. Открыть программу Sim800 Series ArmFile Download, выбрать COM порт, добавить 10 аудиофайлов и нажать START
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/Series_ArmFile_Download_v1.00.JPG)
