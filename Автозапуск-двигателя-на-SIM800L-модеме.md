@@ -20,7 +20,7 @@
 
 расположение элементов на нижнем слое
 
-![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/1..7.JPG)
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/1...7.jpg)
 
 расположение элементов на верхнем слое
 
@@ -36,7 +36,7 @@
 
 4. Транзисторы BD139 - 6 штук 
 
-![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/BD139.jpg)
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/139.JPG)
 
 5. Клеммники с шагом 5,08 мм - 10 штук
 
@@ -52,7 +52,7 @@
 
 8. GSM модем Sim800L на красной платке
 
-![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/Sim800L_red.jpg)
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/SIM.JPG)
 
 9. Цифровой датчик температуры DS18B20, от 1 до 3, возможно увеличить число прошивкой до 20
 Правильное подключение 
@@ -62,11 +62,5 @@
 Правильная пайка транзисторов и диодов
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/%2BBD139%2B1N4007.JPG)
-
-Желательна внешняя антенна
-
-![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/%2BANT.JPG)
-
-
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/No%20modem.JPG)
