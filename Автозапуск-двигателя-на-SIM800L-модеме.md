@@ -62,4 +62,5 @@
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/%2BBD139%2B1N4007.JPG)
 
+Полуфабрикат
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/No%20modem.JPG)
