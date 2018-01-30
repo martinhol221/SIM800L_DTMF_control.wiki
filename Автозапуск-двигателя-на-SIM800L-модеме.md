@@ -45,11 +45,12 @@
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/HJR1-2CL12V.jpg)
 
-7. Arduino Pro Mini  8Mhz 3.3V  с панелькой
+7. [Arduino Pro Mini  8Mhz 3.3V  с панелькой](s.aliexpress.com/nMnq26V7?fromSns)
+
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/ArduinoProMini.jpg)
 
-8. GSM модем Sim800L на красной платке
+8. [GSM модем Sim800L на красной платке](s.aliexpress.com/QfQ3a2UF?fromSns) 
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/SIM.JPG)
 
@@ -64,3 +65,5 @@
 
 Полуфабрикат
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/No%20modem.JPG)
+
+[Выносная антенна](s.aliexpress.com/rMniUFRN?fromSns)
