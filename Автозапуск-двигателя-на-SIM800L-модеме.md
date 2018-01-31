@@ -1,4 +1,4 @@
-# Мануал по пайке, для минимальной комплектации
+# Набор для сборки
 
 ## Детали который понадобятся
 
@@ -17,11 +17,11 @@
    * 1 линейный стабилизатор HT7333-A (с низким падением напряжения!!!)
    * 2 оптопары PC817
 
-расположение элементов на нижнем слое
+Расположение элементов на нижнем слое
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/1.7.6.bottom.jpg)
 
-расположение элементов на верхнем слое
+Расположение элементов на верхнем слое
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/1.7.6.top.jpg)
 
@@ -68,4 +68,4 @@
 Полуфабрикат
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/No%20modem.JPG)
 
-[Выносная антенна](https://ru.aliexpress.com/item/2dbi-3dbi-gsm-824-960Mhz-1710-1990Mhz-GSM-antenna-SMA-plug-male-connector-Aerial-1-5M/32228127548.html?shortkey=rMniUFRN&addresstype=600)
+[Выносная антенна, обязательна](https://ru.aliexpress.com/item/2dbi-3dbi-gsm-824-960Mhz-1710-1990Mhz-GSM-antenna-SMA-plug-male-connector-Aerial-1-5M/32228127548.html?shortkey=rMniUFRN&addresstype=600)
