@@ -19,11 +19,11 @@
 
 расположение элементов на нижнем слое
 
-![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/1...7.jpg)
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/1.7.6.bottom.jpg)
 
 расположение элементов на верхнем слое
 
-![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/1.7.jpg)
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/1.7.6.top.jpg)
 
 2. DC-DC преобразователь настроенный на 4 вольта, заменен переменный резистор на постоянный сопротивлением в 27 Ком
 
