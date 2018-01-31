@@ -49,6 +49,7 @@
 
 7. [Arduino Pro Mini  8Mhz 3.3V  с панелькой](https://ru.aliexpress.com/item/WAVGAT-Atmega328-3-3V-Version-Pro-Mini-Module-16M-For-Arduino-Compatible/32820596876.html?shortkey=nMnq26V7&addresstype=600)
 
+и [USB-TTL конвертер для прошивки](https://ru.aliexpress.com/store/product/CH340-module-instead-of-PL2303-CH340G-RS232-to-TTL-module-upgrade-USB-to-serial-port-in/1962508_32630048726.html?spm=a2g0v.12010615.0.0.14912efdqdlWSO)
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/ArduinoProMini.jpg)
 
