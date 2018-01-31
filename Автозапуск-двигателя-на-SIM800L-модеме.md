@@ -45,12 +45,12 @@
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/HJR1-2CL12V.jpg)
 
-7. [Arduino Pro Mini  8Mhz 3.3V  с панелькой](s.aliexpress.com/nMnq26V7?fromSns)
+7. [Arduino Pro Mini  8Mhz 3.3V  с панелькой](https://ru.aliexpress.com/item/WAVGAT-Atmega328-3-3V-Version-Pro-Mini-Module-16M-For-Arduino-Compatible/32820596876.html?shortkey=nMnq26V7&addresstype=600)
 
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/ArduinoProMini.jpg)
 
-8. [GSM модем Sim800L на красной платке](s.aliexpress.com/QfQ3a2UF?fromSns) 
+8. [GSM модем Sim800L на красной платке](https://ru.aliexpress.com/item/Free-Shipping-Smallest-SIM800L-GPRS-GSM-Module-MicroSIM-Card-Core-BOard-Quad-band-TTL-Serial-Port/32637906564.html?shortkey=QfQ3a2UF&addresstype=600) 
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/SIM.JPG)
 
@@ -66,4 +66,4 @@
 Полуфабрикат
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/No%20modem.JPG)
 
-[Выносная антенна](s.aliexpress.com/rMniUFRN?fromSns)
+[Выносная антенна](https://ru.aliexpress.com/item/2dbi-3dbi-gsm-824-960Mhz-1710-1990Mhz-GSM-antenna-SMA-plug-male-connector-Aerial-1-5M/32228127548.html?shortkey=rMniUFRN&addresstype=600)
