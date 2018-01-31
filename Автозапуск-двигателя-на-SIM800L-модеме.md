@@ -25,6 +25,8 @@
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/1.7.6.top.jpg)
 
+Красным выделены не обязательные элементы
+
 2. DC-DC преобразователь настроенный на 4 вольта, заменен переменный резистор на постоянный сопротивлением в 27 Ком
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/DC-DC-Mini-27K.jpg)
