@@ -5,9 +5,9 @@
 
 2. Prepare 10 audio files in the format  **.ARM** name `1.arm .... 10.arm`,  [or download an already completed archive with files voiced by my wife in Russian](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/Voise_for_%20Series_ArmFile_Download_v1.00.rar) 
 
-3. Connect the ground of the modem and UART-USB converter and TX (USB-TTL) to RX (SIM800L), RX (USB-TTL) to TX (SIM800L), by feeding to the modem power.
+3. Connect the ground of the modem and UART-USB converter and TX to RX, RX to TX, by feeding to the modem power.
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/load_audio.JPG)
- It is important to understand that the modem works with logical levels of 2.85V and most USB-TTL converters are 3.3 or 5 volts. 
+ It is important to understand that the modem works with logical levels of 2.85V and most USB-TTL converters are 3.3 or 5 volts. It is necessary to use a voltage divider on resistors 1k and 10k
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/UART.JPG)
 
 
