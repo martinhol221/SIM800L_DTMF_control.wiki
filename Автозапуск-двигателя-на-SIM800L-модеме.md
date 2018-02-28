@@ -1,7 +1,7 @@
 # Набор для сборки
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/shema.JPG)
-[Схема в PDF](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/shema.PDF)
+[Схема в PDF](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/Shema.pdf)
 
 
 ## Детали который понадобятся
