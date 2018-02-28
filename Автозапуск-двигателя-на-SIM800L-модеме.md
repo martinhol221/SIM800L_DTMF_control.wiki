@@ -1,5 +1,9 @@
 # Набор для сборки
 
+![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/shema.JPG)
+[Схема в PDF](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/shema.PDF)
+
+
 ## Детали который понадобятся
 
 1. Печатная плата, самое сложное и одновременно простое
