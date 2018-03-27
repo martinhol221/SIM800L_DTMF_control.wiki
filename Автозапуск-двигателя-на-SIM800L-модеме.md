@@ -51,17 +51,17 @@
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/HJR1-2CL12V.jpg)
 
-7. [Arduino Pro Mini  8Mhz 3.3V  с панелькой](https://ru.aliexpress.com/item/WAVGAT-Atmega328-3-3V-Version-Pro-Mini-Module-16M-For-Arduino-Compatible/32820596876.html?shortkey=nMnq26V7&addresstype=600)
+7. [Arduino Pro Mini  8Mhz 3.3V  с панелькой](https://ru.aliexpress.com/store/product/1Set-Pro-Mini-328-atmega328-Module-Mini-ATMEGA328-3-3V-8MHz-Replace-ATMEGA128-for-Arduino-Compatible/2996052_32810902141.html?spm=a2g0v.12010615.0.0.4be11e0751EJGW)
 
 и [USB-TTL конвертер на CH350G для прошивки](https://ru.aliexpress.com/store/product/CH340-module-instead-of-PL2303-CH340G-RS232-to-TTL-module-upgrade-USB-to-serial-port-in/1962508_32630048726.html?spm=a2g0v.12010615.0.0.14912efdqdlWSO) или [на CP2102 с линией DTR](https://ru.aliexpress.com/store/product/CJMCU-CP2102-MICRO-USB-to-UART-TTL-Module-6Pin-Serial-Converter-UART-STC-Replace-FT232-NEW/1962508_32741917243.html?spm=a2g0v.12010615.0.0.35d53394PKmAY4)
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/ArduinoProMini.jpg)
 
-8. [GSM модем Sim800L на красной платке](https://ru.aliexpress.com/item/Free-Shipping-Smallest-SIM800L-GPRS-GSM-Module-MicroSIM-Card-Core-BOard-Quad-band-TTL-Serial-Port/32637906564.html?shortkey=QfQ3a2UF&addresstype=600) 
+8. [GSM модем Sim800L на красной платке](https://ru.aliexpress.com/store/product/SIM800L-Smallest-GPRS-GSM-Micro-SIM-Card-Board-Module-Lights-Indicator-3-7-4-2V-GPS/2996052_32816651764.html?spm=a2g0v.12010615.0.0.6b645bebXYP97W) 
 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/SIM.JPG)
 
-9. Цифровой датчик температуры DS18B20, от 1 до 3, возможно увеличить число прошивкой до 20
+9. [Цифровой датчик температуры DS18B20](https://ru.aliexpress.com/store/product/New-Waterproof-Digital-Thermal-Probe-Temperature-Sensor-DS18B20-With-Length-1M-Cable/2996052_32813879737.html?spm=a2g0v.12010615.0.0.1a502236qWDuCy), от 1 до 3, возможно увеличить число прошивкой до 20
 Правильное подключение 
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/%2B3DS18B20.JPG)
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/Ds18B20.jpg)
@@ -73,4 +73,9 @@
 Полуфабрикат
 ![](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/img/No%20modem.JPG)
 
-[Выносная антенна, обязательна](https://ru.aliexpress.com/item/2dbi-3dbi-gsm-824-960Mhz-1710-1990Mhz-GSM-antenna-SMA-plug-male-connector-Aerial-1-5M/32228127548.html?shortkey=rMniUFRN&addresstype=600)
+[Выносная антенна, обязательна](https://ru.aliexpress.com/item/GSM-GPRS-Antenna-433-Mhz-2-5dbi-Cable-90-SMA-Male-Universal-DAB-Patch-Aerial/32814016240.html?spm=a2g0s.9042311.0.0.F7VQEP)
+
+
+
+
+
