@@ -65,3 +65,8 @@
 1 WAV 
 
 2 WAV_ADPCM 
+
+
+Переключение аудиокодеков AMR-HR/AMR-FR/EFR/FR/HR
+AT+SVR=16
+AT+SVR=2
